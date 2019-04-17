@@ -1,6 +1,6 @@
 # High Tech Lowlives
-- [NPCs](HTLLNPCs.md)
-- [Setting](HTLLsetting.md)
-- [Player Characters](HTLLPCharacters.md)
-- [Space Drugs](HTLLSpaceDrugs.md)
-- [Organizations](HTLLOrganizations.md)
+- [NPCs](HTLLNPCs)
+- [Setting](HTLLsetting)
+- [Player Characters](HTLLPCharacters)
+- [Space Drugs](HTLLSpaceDrugs)
+- [Organizations](HTLLOrganizations)
